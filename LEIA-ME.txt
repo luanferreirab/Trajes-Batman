@@ -1,0 +1,12 @@
+BATMAN — THE BATSUIT EXPERIENCE (Angular)
+
+Requisitos: Node.js 18.19+ ou 20.11+ e npm.
+
+Instalação e execução:
+1. npm install
+2. npm start
+3. Acesse http://localhost:4200
+
+Para gerar a versão de produção: npm run build
+
+A interface e as ilustrações conceituais originais foram preservadas. O aplicativo inicializa a galeria dentro do componente Angular. Projeto de fã não oficial.
